@@ -11,7 +11,7 @@ The platform will provide essential features such as workout logging, meal plann
 * Prapullanath Divi {Testing Developer}
 ### Programming Languages & Tools
 1. UI/UX [Figma, TensorFlow, OpenCV]
-1. Frontend [React.js, Tailwind CSS, Context API]
+1. Frontend [React.js, CSS, Context API]
 1. Backend [Node.js with Express.js, MongoDB, JWT]
 1. Testing [API Testing]
 1. Cloud Services [AWS, Heroku, or DigitalOcean, AWS S3]
