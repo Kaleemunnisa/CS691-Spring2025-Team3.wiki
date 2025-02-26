@@ -1,6 +1,7 @@
 Welcome to the CS691-Spring2025-Team3 wiki!
 # Title
  EAT & FIT
+Team email : eatandfitteam3@gmail.com
 ## Project Description
 Overview: This project aims to develop a comprehensive health and fitness tracking platform that allows users to track their workouts, meals, and progress in a way that is intuitive, engaging, and personalized. The platform will empower users to achieve their fitness goals by providing the necessary tools and resources to track and manage workouts, nutrition, and overall well-being.
 The platform will provide essential features such as workout logging, meal planning, recipe discovery, community engagement, and integration with popular wearable devices and fitness apps (eg, Apple HealthKit, and Fitbit). Additionally, users will have access to educational content that helps them make informed decisions about their fitness and health journey.
