@@ -2,7 +2,8 @@ Welcome to the CS691-Spring2025-Team3 wiki!
 # Title
  EAT & FIT
  
-""" image """
+![logo](https://github.com/user-attachments/assets/b2182727-3ddd-4287-91ab-5e902423d268)
+
 
 Team email : eatandfitteam3@gmail.com
 ## Project Description
@@ -26,4 +27,8 @@ Sprint-1
 
 Sprint -2
 
-[Sprint-2 Link](https://www.notion.so/Sprint-2-1957ed60872b80d1b179d13be0820123?pvs=4)
+[Sprint-2 Link](https://drive.google.com/file/d/1GrRc6GkM6r-dmsYX6WJ2wo3r09TVe14S/view?usp=drive_link)
+
+Sprint -3
+
+[Sprint-3 Link](https://docs.google.com/document/d/1L2BobFynh5A9HdPDU6qS47TfAGQTDott/edit?usp=drive_link&ouid=100392033119728337383&rtpof=true&sd=true)
