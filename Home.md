@@ -32,3 +32,7 @@ Sprint -2
 Sprint -3
 
 [Sprint-3 Link](https://docs.google.com/document/d/1L2BobFynh5A9HdPDU6qS47TfAGQTDott/edit?usp=drive_link&ouid=100392033119728337383&rtpof=true&sd=true)
+
+Midterm
+
+[Midterm ](https://docs.google.com/presentation/d/1fuM7rzrish2NEpTL78iD5NtoK1csqU6F/edit?usp=drive_link&ouid=100392033119728337383&rtpof=true&sd=true)
